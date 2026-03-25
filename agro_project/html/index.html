@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroCenter · farm & field (India)</title>
+    
+    <!-- External CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <!-- Local CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<!-- Top Bar with Contact Info -->
+<div class="top-bar">
+    <div class="contact-info">
+        <span><i class="fas fa-phone-alt"></i> +91 1800-GROW-AGRO</span>
+        <span><i class="fas fa-envelope"></i> help@agrocenter.in</span>
+    </div>
+    <div class="user-links" id="userLinks">
+        <a href="#" id="loginTrigger"><i class="fas fa-sign-in-alt"></i> Login</a>
+        <a href="#" id="registerTrigger"><i class="fas fa-user-plus"></i> Register</a>
+    </div>
+</div>
+
+<!-- Main Header with Logo and Search -->
+<div class="main-header">
+    <div class="logo-area">
+        <i class="fas fa-leaf logo-icon"></i>
+        <div class="logo-text">
+            <h2>AgroCenter</h2>
+            <p>BHARAT KA KISAN, BHARAT KI SHAAN</p>
+        </div>
+    </div>
+    <div class="search-bar">
+        <input type="text" id="searchInput" placeholder="Search seeds, tractors, tools...">
+        <button id="searchBtn"><i class="fas fa-search"></i></button>
+    </div>
+    <div class="header-icons">
+        <div class="icon-user" id="userIcon"><i class="fas fa-user-circle"></i></div>
+        <div class="icon-cart" id="cartIcon">
+            <i class="fas fa-shopping-basket"></i>
+            <span class="cart-count" id="cartCount">0</span>
+        </div>
+    </div>
+</div>
+
+<!-- Category Navigation -->
+<div class="category-nav">
+    <a href="#" class="page-link" data-page="all"><i class="fas fa-store"></i> All products</a>
+    <a href="#" class="page-link" data-page="seeds"><i class="fas fa-seedling"></i> Seeds</a>
+    <a href="#" class="page-link" data-page="machinery"><i class="fas fa-tractor"></i> Machinery</a>
+    <a href="#" class="page-link" data-page="fertilizers"><i class="fas fa-flask"></i> Fertilizers</a>
+    <a href="#" class="page-link" data-page="tools"><i class="fas fa-cut"></i> Tools</a>
+</div>
+
+<!-- Page Header -->
+<div class="page-header" id="pageHeader">
+    <h2 id="currentPageTitle">All products</h2>
+    <a href="#" id="backToAllLink" class="back-link" style="display: none;"><i class="fas fa-arrow-left"></i> back to catalog</a>
+</div>
+
+<!-- Product Grid -->
+<div class="product-grid" id="productGrid"></div>
+
+<!-- Admin Orders Panel (Hidden by default) -->
+<div id="adminOrdersPanel" style="display: none;" class="orders-panel">
+    <h3><i class="fas fa-clipboard-list"></i> recent orders (admin view)</h3>
+    <div class="order-list" id="orderList"></div>
+</div>
+
+<!-- Overlay for modals -->
+<div class="overlay" id="overlay"></div>
+
+<!-- Cart Sidebar -->
+<div class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+        <span><i class="fas fa-shopping-basket"></i> cart</span>
+        <button class="close-cart" id="closeCartBtn">&times;</button>
+    </div>
+    <ul class="cart-items" id="cartItemsList"></ul>
+    <div class="cart-total"><span>Total:</span> <span id="cartTotalAmount">₹0</span></div>
+    <button class="checkout-btn" id="checkoutBtn"><i class="fas fa-credit-card"></i> place order</button>
+</div>
+
+<!-- Login Modal -->
+<div class="login-modal" id="loginModal">
+    <div class="login-panel">
+        <h3><i class="fas fa-leaf"></i> AgroCenter login</h3>
+        <div class="tabs">
+            <button class="tab-btn active" id="tabUser">User</button>
+            <button class="tab-btn" id="tabAdmin">Admin</button>
+        </div>
+        <div class="login-form" id="loginForm">
+            <input type="text" placeholder="username" id="loginUsername" value="">
+            <input type="password" placeholder="password" id="loginPassword" value="">
+            <div style="font-size: 0.8rem; color: #666; margin: 0.5rem 0;">
+                <strong>Demo Credentials:</strong><br>
+                Admin: admin / admin123<br>
+                User: any name / any password
+            </div>
+            <button id="loginSubmitBtn"><i class="fas fa-sign-in-alt"></i> sign in</button>
+        </div>
+        <button class="close-modal" id="closeModalBtn">close</button>
+    </div>
+</div>
+
+<!-- User Profile Modal -->
+<div class="user-profile-modal" id="userProfileModal">
+    <div class="profile-panel">
+        <div class="profile-header">
+            <button class="close-profile" id="closeProfileBtn">&times;</button>
+        </div>
+        <div id="profileContent" class="profile-content">
+            <!-- Profile content will be dynamically inserted here -->
+        </div>
+    </div>
+</div>
+
+<!-- Footer -->
+<footer>
+    <p>🌱 AgroCenter India – since 1987 | <a href="#" style="color:#f3d37c;">privacy</a> | <a href="#" style="color:#f3d37c;">farmers market</a></p>
+</footer>
+
+<!-- Local JavaScript -->
+<script src="../js/script.js"></script>
+
+</body>
+</html>
